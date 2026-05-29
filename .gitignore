@@ -1,0 +1,12 @@
+wp-admin
+wp-includes
+zip
+wp-content/themes
+wp-content/plugins/modele/assets/dist
+wp-content/plugins
+zip/
+
+!wp-content/plugins/modele
+
+
+*.log
